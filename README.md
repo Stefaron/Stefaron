@@ -13,11 +13,8 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# Halo semua 👋
-
-Perkenalkan nama saya **Stefaron Budhi Santosa**.\
-
-Saya seorang **Student di Bangkit Academy** [LinkedIn](https://www.linkedin.com/in/stefaron-budhi/).\
+# GM 👋
+[LinkedIn](https://www.linkedin.com/in/stefaron-budhi/).\
 
 <p align="left">
 <a href="https://github.com/Stefaron/">
