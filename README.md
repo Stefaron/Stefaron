@@ -1,24 +1,32 @@
-<!--
-**Stefaron/Stefaron** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Stefaron Budhi Santosa
 
-Here are some ideas to get you started:
+**Android engineer by trade, fullstack when the project calls for it.**
+Kotlin and Jetpack Compose at retail scale — TypeScript, Node and Solidity for web3 products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Yogyakarta, Indonesia · [stefaronbs@gmail.com](mailto:stefaronbs@gmail.com) · [LinkedIn](https://linkedin.com/in/stefaron-budhi)
 
-# GM 👋
-[LinkedIn](https://www.linkedin.com/in/stefaron-budhi/).\
+---
 
-<p align="left">
-<a href="https://github.com/Stefaron/">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=dimasmds&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=dimasmds&layout=compact&langs_count=8&theme=algolia"/>
-</a>
-</p>
+## Selected work
+
+**[Gambit](https://gambit-apps.vercel.app)** — chess MiniApp inside Celo MiniPay
+Next.js frontend with wallet connection, Node backend, and Solidity contracts handling on-chain match payouts. Built with a four-person team during a Celo hackathon; I owned the frontend and the payout flow (25 of 61 commits). → [repo](https://github.com/EzraNahumury/celo_hackaton2)
+
+**Payroute** — x402 payment rail on Mantle
+Escrow [contracts](https://github.com/payroute-protocol/x402-contracts) in Foundry and the [TypeScript SDK](https://github.com/payroute-protocol/payroute-x402-sdk) for pay-per-request APIs (v1.0.1), plus backend billing services. Sole author on both the contracts and the SDK.
+
+**[Liqu](https://github.com/Liqu-Finance/agent_erc8004)** — ERC-8004 agent registry
+Trustless agent identity, reputation and validation registry in Solidity. Sole author.
+
+**Indomaret POS** — tablet POS app, Kotlin + Jetpack Compose
+Checkout, payment and authorization flows for a 24,351-store retail network. Day job, internal repo.
+
+---
+
+## Stack
+
+`Kotlin` · `Jetpack Compose` · `TypeScript` · `Next.js` · `Node.js` · `Solidity` · `Foundry` · `Python`
+
+## Elsewhere
+
+- Published — batik motif classification with ResNet-50, *AITI* 23(1), 2026
