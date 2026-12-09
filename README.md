@@ -15,7 +15,7 @@ Next.js frontend with wallet connection, Node backend, and Solidity contracts ha
 **[ArbiFans](https://arbifans-frontend.vercel.app)** — creator-subscription dApp
 Top contributor on the Next.js frontend (15 of 31 commits): wagmi / viem / RainbowKit wallet connection, buy flow, creator tip claiming, animated UI. → [repo](https://github.com/Arbifans/frontend)
 
-**Payroute** — x402 payment rail on Mantle
+**[Payroute](https://payroute-x402.vercel.app)** — x402 payment rail on Mantle
 Escrow [contracts](https://github.com/payroute-protocol/x402-contracts) in Foundry and the [TypeScript SDK](https://github.com/payroute-protocol/payroute-x402-sdk) for pay-per-request APIs (v1.0.1), plus backend billing services. Sole author on both the contracts and the SDK.
 
 **[Liqu](https://github.com/Liqu-Finance/agent_erc8004)** — ERC-8004 agent registry
